@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Personal Data Assistant</title>
+
+    <!-- Link CSS -->
+    <link rel="stylesheet" href="/static/style.css">
+
+</head>
+
+<body>
+
+    <!-- ================================= -->
+    <!-- MAIN CONTAINER -->
+    <!-- ================================= -->
+
+    <div class="container">
+
+        <h1>Personal Data Assistant</h1>
+
+
+        <!-- ================================= -->
+        <!-- PDF UPLOAD SECTION -->
+        <!-- ================================= -->
+
+        <div class="upload-section">
+
+            <!-- PDF Input -->
+            <input
+                type="file"
+                id="pdf-upload"
+                accept=".pdf"
+            >
+
+            <!-- Upload Button -->
+            <button onclick="uploadPDF()">
+                Upload PDF
+            </button>
+
+        </div>
+
+
+        <!-- ================================= -->
+        <!-- CHAT SECTION -->
+        <!-- ================================= -->
+
+        <div id="chat-box" class="chat-box"></div>
+
+
+        <!-- ================================= -->
+        <!-- USER INPUT SECTION -->
+        <!-- ================================= -->
+
+        <div class="input-section">
+
+            <input
+                type="text"
+                id="user-input"
+                placeholder="Ask a question about the PDF..."
+            >
+
+            <button onclick="sendMessage()">
+                Send
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- ================================= -->
+    <!-- LOAD JAVASCRIPT -->
+    <!-- ================================= -->
+
+    <script src="/static/script.js"></script>
+
+</body>
+
+</html>
